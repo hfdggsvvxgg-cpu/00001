@@ -1,6 +1,5 @@
 # Adicione um serial por linha. Apague esta linha de instrução antes de publicar se desejar.
 
-GR3467
 YF454
 ikk78
 8767j
